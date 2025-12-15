@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+}
+
+
+.ContactList {
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 20px;
+
+    background-color: #2788c0;
+    color: white;
+
+    
+    
+}
+
+.ContactList__title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ContactList input {
+    width: 90%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+
+.Add-btn {
+    /* width: 100%;
+    padding: 10px;
+
+    background-color: #0fc44b;
+    color: white;
+
+    cursor: pointer; */
+
+
+    padding: 14px 20px;
+    background-color: #201e1e;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.Add-btn:hover {
+    background-color: #6b6c6e;
+}
+
+
+.CardShow {
+    margin-top: 20px;
+}
